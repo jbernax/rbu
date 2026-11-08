@@ -8,7 +8,7 @@
 > **Universal Basic Rent: Institutional Design, Fiscal Architecture, and Multi-Level Pilot Evaluation for Spain**  
 > *A Comprehensive Economic, Legal, and Operational Blueprint*
 
-Este repositorio alberga la investigación académica, la modelización econométrica, el corpus legal y el simulador de políticas para el diseño e implantación de una **Renta Básica Universal (*Universal Basic Rent*, UBR)** en España ante la disrupción del mercado laboral provocada por la inteligencia artificial.
+Este repositorio alberga la investigación académica, la modelización econométrica, el corpus legal y el simulador de políticas para el diseño e implantación de una **Renta Básica Universal (*Universal Basic Rent*, UBR)** en España.
 
  **Lectura en línea y Simulador Interactivo:** [https://jbernax.github.io/renta-basica-universal-ubr/](https://jbernax.github.io/renta-basica-universal-ubr/)
 
