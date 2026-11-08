@@ -1,11 +1,11 @@
-# Renta Básica Universal (UBR) en España ante la Disrupción de la Inteligencia Artificial
+# Renta Básica Universal en España 
 
 [![Live Monograph & Dashboard](https://img.shields.io/badge/GitHub_Pages-Monograf%C3%ADa_%26_Simulador-blue?logo=github)](https://jbernax.github.io/renta-basica-universal-ubr/)
 [![Tests](https://img.shields.io/badge/Tests-125%2F125_Passing-brightgreen?logo=pytest)](tests/)
 [![Sources](https://img.shields.io/badge/Sources-127%2F127_Machine--Verified-success)](plan/sources.yaml)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
 
-> **Universal Basic Rent in an AI-Disrupted Labor Market: Institutional Design, Fiscal Architecture, and Multi-Level Pilot Evaluation for Spain**  
+> **Universal Basic Rent: Institutional Design, Fiscal Architecture, and Multi-Level Pilot Evaluation for Spain**  
 > *A Comprehensive Economic, Legal, and Operational Blueprint*
 
 Este repositorio alberga la investigación académica, la modelización econométrica, el corpus legal y el simulador de políticas para el diseño e implantación de una **Renta Básica Universal (*Universal Basic Rent*, UBR)** en España ante la disrupción del mercado laboral provocada por la inteligencia artificial.
